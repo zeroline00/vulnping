@@ -1,0 +1,71 @@
+{
+  "$schema": "https://raw.githubusercontent.com/googleapis/release-please/main/schemas/config.json",
+  "bootstrap-sha": "aeb9419801c245821213b51b7333b6fcf6c14ca6",
+  "include-component-in-tag": false,
+  "bump-minor-pre-major": true,
+  "packages": {
+    ".": {
+      "release-type": "python",
+      "extra-files": [
+        {
+          "type": "toml",
+          "path": "uv.lock",
+          "jsonpath": "$.package[?(@.name.value=='vulnping')].version"
+        }
+      ]
+    }
+  },
+  "changelog-sections": [
+    {
+      "type": "feat",
+      "section": "Features"
+    },
+    {
+      "type": "fix",
+      "section": "Bug Fixes"
+    },
+    {
+      "type": "perf",
+      "section": "Performance Improvements"
+    },
+    {
+      "type": "revert",
+      "section": "Reverts"
+    },
+    {
+      "type": "docs",
+      "section": "docs",
+      "hidden": true
+    },
+    {
+      "type": "chore",
+      "section": "chore",
+      "hidden": true
+    },
+    {
+      "type": "ci",
+      "section": "ci",
+      "hidden": true
+    },
+    {
+      "type": "test",
+      "section": "test",
+      "hidden": true
+    },
+    {
+      "type": "refactor",
+      "section": "refactor",
+      "hidden": true
+    },
+    {
+      "type": "style",
+      "section": "style",
+      "hidden": true
+    },
+    {
+      "type": "build",
+      "section": "build",
+      "hidden": true
+    }
+  ]
+}
